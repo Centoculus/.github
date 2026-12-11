@@ -21,5 +21,4 @@ The packages are being published right now – watch this organization to see th
 
 - Website: [centoculus.com](https://centoculus.com)
 - Web app: [app.centoculus.com](https://app.centoculus.com)
-- API reference: [app.centoculus.com/docs/api](https://app.centoculus.com/docs/api)
 - Free plan: [create an account](https://app.centoculus.com/app/register)
